@@ -1,0 +1,7 @@
+cat > frontend/style.css << EOL
+body{margin:0;font-family:sans-serif;background:#eef2f7}
+.app{max-width:420px;margin:auto;padding:15px}
+.header{background:#229ED9;color:#fff;text-align:center;padding:15px;border-radius:12px}
+.card{background:#fff;margin-top:15px;padding:20px;border-radius:16px}
+button{width:100%;padding:12px;margin-top:10px;border:none;border-radius:10px;background:#229ED9;color:#fff}
+EOL

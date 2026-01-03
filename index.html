@@ -1,0 +1,22 @@
+cat > frontend/index.html << EOL
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Quiz Mini App</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <div class="header">🧠 Quiz & Earn</div>
+  <div class="card">
+    <h3 id="question">Loading...</h3>
+    <div id="options"></div>
+    <p id="result"></p>
+  </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
+EOL
